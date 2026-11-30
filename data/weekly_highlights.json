@@ -18996,5 +18996,99 @@
       }
     ],
     "price_changes": []
+  },
+  {
+    "week_start": "2026-11-24",
+    "week_end": "2026-11-30",
+    "new_listings": [
+      {
+        "listing_id": "pg-500336861",
+        "property_name": "The Greenwich",
+        "address": "13 Seletar Road, Seletar / Yio Chu Kang",
+        "price": 1200000
+      },
+      {
+        "listing_id": "pg-500278911",
+        "property_name": "Viva Vista",
+        "address": "3 South Buona Vista Road, Buona Vista / West Coast / Clementi New Town",
+        "price": 1299000
+      },
+      {
+        "listing_id": "pg-500314729",
+        "property_name": "Symphony Suites",
+        "address": "5 Yishun Close, Sembawang / Yishun",
+        "price": 1100000
+      },
+      {
+        "listing_id": "pg-60167058",
+        "property_name": "Carlyx Residence",
+        "address": "39 Carlisle Road, Farrer Park / Serangoon Rd",
+        "price": 1200000
+      },
+      {
+        "listing_id": "pg-500280322",
+        "property_name": "RiverBay",
+        "address": "23 Mar Thoma Road, Balestier / Toa Payoh",
+        "price": 1288000
+      }
+    ],
+    "went_inactive": [
+      {
+        "listing_id": "pg-500186280",
+        "property_name": "Presto @ Upper Serangoon",
+        "address": "528 Upper Serangoon Road, Hougang / Punggol / Sengkang",
+        "last_price": 1199999
+      },
+      {
+        "listing_id": "pg-500281243",
+        "property_name": "The Greenwich",
+        "address": "1 Seletar Road, Seletar / Yio Chu Kang",
+        "last_price": 1160000
+      },
+      {
+        "listing_id": "pg-500284198",
+        "property_name": "River Isles",
+        "address": "Punggol Central, Hougang / Punggol / Sengkang",
+        "last_price": 1238000
+      },
+      {
+        "listing_id": "pg-500284605",
+        "property_name": "The Terrace",
+        "address": "100 Edgedale Plains, Hougang / Punggol / Sengkang",
+        "last_price": 1530000
+      },
+      {
+        "listing_id": "pg-24446787",
+        "property_name": "Normanton Park",
+        "address": "45 Normanton Park, Buona Vista / West Coast / Clementi New Town",
+        "last_price": 1448000
+      },
+      {
+        "listing_id": "pg-500328075",
+        "property_name": "The Sen",
+        "address": "De Souza Avenue, Clementi Park / Upper Bukit Timah",
+        "last_price": 1546000
+      }
+    ],
+    "price_changes": [
+      {
+        "listing_id": "pg-25415845",
+        "property_name": "The Watergardens",
+        "address": "",
+        "old_price": 1458000,
+        "new_price": 1400000,
+        "change_amount": -58000,
+        "change_percent": -4.0
+      },
+      {
+        "listing_id": "pg-500262363",
+        "property_name": "Kingsford Waterbay",
+        "address": "",
+        "old_price": 1300000,
+        "new_price": 1200000,
+        "change_amount": -100000,
+        "change_percent": -7.7
+      }
+    ]
   }
 ]

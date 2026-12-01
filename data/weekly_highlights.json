@@ -19090,5 +19090,86 @@
         "change_percent": -7.7
       }
     ]
+  },
+  {
+    "week_start": "2026-11-25",
+    "week_end": "2026-12-01",
+    "new_listings": [
+      {
+        "listing_id": "pg-500289091",
+        "property_name": "Kingsford Waterbay",
+        "address": "84 Upper Serangoon View, Hougang / Punggol / Sengkang",
+        "price": 1260000
+      },
+      {
+        "listing_id": "pg-25499565",
+        "property_name": "Dairy Farm Residences",
+        "address": "8 Dairy Farm Lane, Dairy Farm / Bukit Panjang / Choa Chu Kang",
+        "price": 1350000
+      }
+    ],
+    "went_inactive": [
+      {
+        "listing_id": "pg-25415845",
+        "property_name": "The Watergardens",
+        "address": "29 Canberra Drive, Sembawang / Yishun",
+        "last_price": 1400000
+      },
+      {
+        "listing_id": "pg-500185436",
+        "property_name": "Kingsford Waterbay",
+        "address": "66 Upper Serangoon View, Hougang / Punggol / Sengkang",
+        "last_price": 1250000
+      },
+      {
+        "listing_id": "pg-25577108",
+        "property_name": "The Promenade @ Pelikat",
+        "address": "183 Jalan Pelikat, Hougang / Punggol / Sengkang",
+        "last_price": 1298888
+      },
+      {
+        "listing_id": "pg-500232357",
+        "property_name": "The Verve",
+        "address": "23 Jalan Rajah Road, Balestier / Toa Payoh",
+        "last_price": 1250000
+      },
+      {
+        "listing_id": "pg-500274747",
+        "property_name": "Bliss Loft",
+        "address": "25 Kim Keat Close, Balestier / Toa Payoh",
+        "last_price": 1220000
+      },
+      {
+        "listing_id": "pg-500307454",
+        "property_name": "Rezi 3Two",
+        "address": "48 Lorong 32 Geylang, Eunos / Geylang / Paya Lebar",
+        "last_price": 1488888
+      },
+      {
+        "listing_id": "pg-60148735",
+        "property_name": "Regent Residences",
+        "address": "1091 Serangoon Road, Balestier / Toa Payoh",
+        "last_price": 1490000
+      },
+      {
+        "listing_id": "pg-500308077",
+        "property_name": "Heron Bay",
+        "address": "Upper Serangoon View, Hougang / Punggol / Sengkang",
+        "last_price": 1288888
+      },
+      {
+        "listing_id": "pg-500327198",
+        "property_name": "Wandervale",
+        "address": "363 Choa Chu Kang Avenue 3, Dairy Farm / Bukit Panjang / Choa Chu Kang",
+        "last_price": 1549999
+      },
+      {
+        "listing_id": "pg-500278911",
+        "property_name": "Viva Vista",
+        "address": "3 South Buona Vista Road, Buona Vista / West Coast / Clementi New Town",
+        "last_price": 1299000
+      }
+    ],
+    "price_changes": []
   }
 ]

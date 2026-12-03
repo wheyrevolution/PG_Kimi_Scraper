@@ -19171,5 +19171,37 @@
       }
     ],
     "price_changes": []
+  },
+  {
+    "week_start": "2026-11-27",
+    "week_end": "2026-12-03",
+    "new_listings": [],
+    "went_inactive": [
+      {
+        "listing_id": "pg-500253070",
+        "property_name": "Verdale",
+        "address": "12 De Souza Avenue, Clementi Park / Upper Bukit Timah",
+        "last_price": 1438000
+      },
+      {
+        "listing_id": "pg-500307357",
+        "property_name": "8 @ Woodleigh",
+        "address": "2 Woodleigh Close, Macpherson / Potong Pasir",
+        "last_price": 1580000
+      },
+      {
+        "listing_id": "pg-500316129",
+        "property_name": "Palm Gardens",
+        "address": "2D Hong San Walk, Dairy Farm / Bukit Panjang / Choa Chu Kang",
+        "last_price": 1088000
+      },
+      {
+        "listing_id": "pg-500332314",
+        "property_name": "North Gaia",
+        "address": "45 Yishun Close, Sembawang / Yishun",
+        "last_price": 1550000
+      }
+    ],
+    "price_changes": []
   }
 ]

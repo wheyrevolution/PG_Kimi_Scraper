@@ -19266,5 +19266,60 @@
       }
     ],
     "price_changes": []
+  },
+  {
+    "week_start": "2026-11-29",
+    "week_end": "2026-12-05",
+    "new_listings": [
+      {
+        "listing_id": "pg-500225405",
+        "property_name": "The Tre Ver",
+        "address": "60 Potong Pasir Avenue 1, Macpherson / Potong Pasir",
+        "price": 1450000
+      }
+    ],
+    "went_inactive": [
+      {
+        "listing_id": "pg-25415845",
+        "property_name": "The Watergardens",
+        "address": "29 Canberra Drive, Sembawang / Yishun",
+        "last_price": 1400000
+      },
+      {
+        "listing_id": "pg-500255750",
+        "property_name": "Ritz @ Farrer",
+        "address": "142 Race Course Road, Farrer Park / Serangoon Rd",
+        "last_price": 1300000
+      },
+      {
+        "listing_id": "pg-500307454",
+        "property_name": "Rezi 3Two",
+        "address": "48 Lorong 32 Geylang, Eunos / Geylang / Paya Lebar",
+        "last_price": 1488888
+      },
+      {
+        "listing_id": "pg-25499565",
+        "property_name": "Dairy Farm Residences",
+        "address": "8 Dairy Farm Lane, Dairy Farm / Bukit Panjang / Choa Chu Kang",
+        "last_price": 1350000
+      },
+      {
+        "listing_id": "pg-500339174",
+        "property_name": "Kembangan Court",
+        "address": "5 Jalan Masjid, Eunos / Geylang / Paya Lebar",
+        "last_price": 1480000
+      }
+    ],
+    "price_changes": [
+      {
+        "listing_id": "pg-500314358",
+        "property_name": "Kingsford Waterbay",
+        "address": "",
+        "old_price": 1280000,
+        "new_price": 1250000,
+        "change_amount": -30000,
+        "change_percent": -2.3
+      }
+    ]
   }
 ]

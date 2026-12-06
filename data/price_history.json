@@ -3454,5 +3454,17 @@
     "change_percent": -2.3,
     "recorded_at": "2026-12-05",
     "notes": "Price changed from S$1,280,000"
+  },
+  {
+    "id": "ph-3b7920af",
+    "listing_id": "pg-500297140",
+    "property_id": "prop-defd138a",
+    "property_name": "Kingsford Waterbay",
+    "price": 1279999,
+    "psf": 1433.37,
+    "change_amount": 30000,
+    "change_percent": 2.4,
+    "recorded_at": "2026-12-06",
+    "notes": "Price changed from S$1,249,999"
   }
 ]

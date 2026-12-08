@@ -19455,5 +19455,37 @@
         "change_percent": 3.2
       }
     ]
+  },
+  {
+    "week_start": "2026-12-02",
+    "week_end": "2026-12-08",
+    "new_listings": [],
+    "went_inactive": [
+      {
+        "listing_id": "pg-500284198",
+        "property_name": "River Isles",
+        "address": "Punggol Central, Hougang / Punggol / Sengkang",
+        "last_price": 1238000
+      },
+      {
+        "listing_id": "pg-500109546",
+        "property_name": "Lilydale",
+        "address": "552 Yishun Ave 6, Sembawang / Yishun",
+        "last_price": 1099000
+      },
+      {
+        "listing_id": "pg-500321164",
+        "property_name": "Savannah Condopark",
+        "address": "31 Simei Rise, Pasir Ris / Tampines",
+        "last_price": 1550000
+      },
+      {
+        "listing_id": "pg-25452168",
+        "property_name": "The Rivervale",
+        "address": "7 Rivervale Link, Hougang / Punggol / Sengkang",
+        "last_price": 1555555
+      }
+    ],
+    "price_changes": []
   }
 ]

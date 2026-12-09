@@ -19487,5 +19487,50 @@
       }
     ],
     "price_changes": []
+  },
+  {
+    "week_start": "2026-12-03",
+    "week_end": "2026-12-09",
+    "new_listings": [],
+    "went_inactive": [
+      {
+        "listing_id": "pg-500316129",
+        "property_name": "Palm Gardens",
+        "address": "2D Hong San Walk, Dairy Farm / Bukit Panjang / Choa Chu Kang",
+        "last_price": 1088000
+      },
+      {
+        "listing_id": "pg-500339510",
+        "property_name": "The Alps Residences",
+        "address": "Tampines Avenue 10, Pasir Ris / Tampines",
+        "last_price": 1120000
+      },
+      {
+        "listing_id": "pg-500330171",
+        "property_name": "Wynwood Grand",
+        "address": "21 Woodlands Drive 17, Admiralty / Woodlands",
+        "last_price": 1498000
+      }
+    ],
+    "price_changes": [
+      {
+        "listing_id": "pg-500010094",
+        "property_name": "Viva Vista",
+        "address": "",
+        "old_price": 1299999,
+        "new_price": 1249999,
+        "change_amount": -50000,
+        "change_percent": -3.8
+      },
+      {
+        "listing_id": "pg-500224382",
+        "property_name": "Kingsford Waterbay",
+        "address": "",
+        "old_price": 1300000,
+        "new_price": 1250000,
+        "change_amount": -50000,
+        "change_percent": -3.8
+      }
+    ]
   }
 ]

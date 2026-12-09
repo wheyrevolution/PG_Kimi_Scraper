@@ -3478,5 +3478,29 @@
     "change_percent": 3.2,
     "recorded_at": "2026-12-07",
     "notes": "Price changed from S$1,200,000"
+  },
+  {
+    "id": "ph-185e7ad7",
+    "listing_id": "pg-500010094",
+    "property_id": "prop-1874290a",
+    "property_name": "Viva Vista",
+    "price": 1249999,
+    "psf": 1197.32,
+    "change_amount": -50000,
+    "change_percent": -3.8,
+    "recorded_at": "2026-12-09",
+    "notes": "Price changed from S$1,299,999"
+  },
+  {
+    "id": "ph-dd96fd3a",
+    "listing_id": "pg-500224382",
+    "property_id": "prop-c2088fee",
+    "property_name": "Kingsford Waterbay",
+    "price": 1250000,
+    "psf": 1470.59,
+    "change_amount": -50000,
+    "change_percent": -3.8,
+    "recorded_at": "2026-12-09",
+    "notes": "Price changed from S$1,300,000"
   }
 ]

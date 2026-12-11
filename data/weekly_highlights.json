@@ -19532,5 +19532,62 @@
         "change_percent": -3.8
       }
     ]
+  },
+  {
+    "week_start": "2026-12-05",
+    "week_end": "2026-12-11",
+    "new_listings": [],
+    "went_inactive": [
+      {
+        "listing_id": "pg-60163737",
+        "property_name": "Carlyx Residence",
+        "address": "39 Carlisle Road, Farrer Park / Serangoon Rd",
+        "last_price": 1200000
+      },
+      {
+        "listing_id": "pg-500280065",
+        "property_name": "Bliss Loft",
+        "address": "25 Kim Keat Close, Balestier / Toa Payoh",
+        "last_price": 1200000
+      },
+      {
+        "listing_id": "pg-500310728",
+        "property_name": "The Greenwich",
+        "address": "7 Seletar Road, Seletar / Yio Chu Kang",
+        "last_price": 1200000
+      },
+      {
+        "listing_id": "pg-500225405",
+        "property_name": "The Tre Ver",
+        "address": "60 Potong Pasir Avenue 1, Macpherson / Potong Pasir",
+        "last_price": 1450000
+      },
+      {
+        "listing_id": "pg-60196160",
+        "property_name": "Coastal Cabana",
+        "address": "22 Jalan Loyang Besar, Changi Airport / Changi Village",
+        "last_price": 1500000
+      }
+    ],
+    "price_changes": [
+      {
+        "listing_id": "pg-500330171",
+        "property_name": "Wynwood Grand",
+        "address": "",
+        "old_price": 1498000,
+        "new_price": 1449000,
+        "change_amount": -49000,
+        "change_percent": -3.3
+      },
+      {
+        "listing_id": "pg-24640515",
+        "property_name": "Kingsford Waterbay",
+        "address": "",
+        "old_price": 1238888,
+        "new_price": 1288882,
+        "change_amount": 49994,
+        "change_percent": 4.0
+      }
+    ]
   }
 ]

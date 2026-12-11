@@ -3502,5 +3502,29 @@
     "change_percent": -3.8,
     "recorded_at": "2026-12-09",
     "notes": "Price changed from S$1,300,000"
+  },
+  {
+    "id": "ph-1a7db031",
+    "listing_id": "pg-500330171",
+    "property_id": "prop-7ca77479",
+    "property_name": "Wynwood Grand",
+    "price": 1449000,
+    "psf": 1747.89,
+    "change_amount": -49000,
+    "change_percent": -3.3,
+    "recorded_at": "2026-12-11",
+    "notes": "Price changed from S$1,498,000"
+  },
+  {
+    "id": "ph-fd2f9fee",
+    "listing_id": "pg-24640515",
+    "property_id": "prop-f3e2fbd7",
+    "property_name": "Kingsford Waterbay",
+    "price": 1288882,
+    "psf": 1516.33,
+    "change_amount": 49994,
+    "change_percent": 4.0,
+    "recorded_at": "2026-12-11",
+    "notes": "Price changed from S$1,238,888"
   }
 ]

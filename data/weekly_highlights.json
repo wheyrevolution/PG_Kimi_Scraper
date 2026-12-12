@@ -19589,5 +19589,44 @@
         "change_percent": 4.0
       }
     ]
+  },
+  {
+    "week_start": "2026-12-06",
+    "week_end": "2026-12-12",
+    "new_listings": [
+      {
+        "listing_id": "pg-500346221",
+        "property_name": "Signature At Yishun",
+        "address": "37 Yishun Street 51, Sembawang / Yishun",
+        "price": 1400000
+      },
+      {
+        "listing_id": "pg-500346715",
+        "property_name": "The Verve",
+        "address": "23 Jalan Rajah Road, Balestier / Toa Payoh",
+        "price": 1250000
+      }
+    ],
+    "went_inactive": [
+      {
+        "listing_id": "pg-500284198",
+        "property_name": "River Isles",
+        "address": "Punggol Central, Hougang / Punggol / Sengkang",
+        "last_price": 1238000
+      },
+      {
+        "listing_id": "pg-500305353",
+        "property_name": "Twin Waterfalls",
+        "address": "110 Punggol Walk, Hougang / Punggol / Sengkang",
+        "last_price": 1515000
+      },
+      {
+        "listing_id": "pg-500278911",
+        "property_name": "Viva Vista",
+        "address": "3 South Buona Vista Road, Buona Vista / West Coast / Clementi New Town",
+        "last_price": 1299000
+      }
+    ],
+    "price_changes": []
   }
 ]

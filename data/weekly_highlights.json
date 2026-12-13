@@ -19628,5 +19628,80 @@
       }
     ],
     "price_changes": []
+  },
+  {
+    "week_start": "2026-12-07",
+    "week_end": "2026-12-13",
+    "new_listings": [
+      {
+        "listing_id": "pg-500245596",
+        "property_name": "Coastal Breeze Residences",
+        "address": "10 Loyang Besar Close, Changi Airport / Changi Village",
+        "price": 1550000
+      },
+      {
+        "listing_id": "pg-500346954",
+        "property_name": "Alexis",
+        "address": "356 Alexandra Road, Alexandra / Commonwealth",
+        "price": 1190000
+      },
+      {
+        "listing_id": "pg-500347138",
+        "property_name": "Bliss Loft",
+        "address": "25 Kim Keat Close, Balestier / Toa Payoh",
+        "price": 1200000
+      }
+    ],
+    "went_inactive": [
+      {
+        "listing_id": "pg-500136465",
+        "property_name": "Kingsford Waterbay",
+        "address": "76 Upper Serangoon View, Hougang / Punggol / Sengkang",
+        "last_price": 1300000
+      },
+      {
+        "listing_id": "pg-500246543",
+        "property_name": "The Verve",
+        "address": "23 Jalan Rajah Road, Balestier / Toa Payoh",
+        "last_price": 1250000
+      },
+      {
+        "listing_id": "pg-500275980",
+        "property_name": "Treasure Mansions",
+        "address": "15 Rosyth Avenue, Hougang / Punggol / Sengkang",
+        "last_price": 1292000
+      },
+      {
+        "listing_id": "pg-500323443",
+        "property_name": "Eastpoint Green",
+        "address": "5 Simei Street 3, Pasir Ris / Tampines",
+        "last_price": 1338000
+      },
+      {
+        "listing_id": "pg-25514876",
+        "property_name": "Phoenix Residences",
+        "address": "81 Phoenix Avenue, Dairy Farm / Bukit Panjang / Choa Chu Kang",
+        "last_price": 1200000
+      },
+      {
+        "listing_id": "pg-24163089",
+        "property_name": "North Gaia",
+        "address": "35 Yishun Close, Sembawang / Yishun",
+        "last_price": 1530000
+      },
+      {
+        "listing_id": "pg-60196160",
+        "property_name": "Coastal Cabana",
+        "address": "22 Jalan Loyang Besar, Changi Airport / Changi Village",
+        "last_price": 1500000
+      },
+      {
+        "listing_id": "pg-500330171",
+        "property_name": "Wynwood Grand",
+        "address": "21 Woodlands Drive 17, Admiralty / Woodlands",
+        "last_price": 1449000
+      }
+    ],
+    "price_changes": []
   }
 ]

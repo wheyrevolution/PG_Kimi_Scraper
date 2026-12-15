@@ -3526,5 +3526,17 @@
     "change_percent": 4.0,
     "recorded_at": "2026-12-11",
     "notes": "Price changed from S$1,238,888"
+  },
+  {
+    "id": "ph-cc8d5880",
+    "listing_id": "pg-500219863",
+    "property_id": "prop-e3a881e1",
+    "property_name": "Hillview Green",
+    "price": 1539900,
+    "psf": 1521.64,
+    "change_amount": -39100,
+    "change_percent": -2.5,
+    "recorded_at": "2026-12-15",
+    "notes": "Price changed from S$1,579,000"
   }
 ]

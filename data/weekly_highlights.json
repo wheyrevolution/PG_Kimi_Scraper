@@ -19766,5 +19766,126 @@
       }
     ],
     "price_changes": []
+  },
+  {
+    "week_start": "2026-12-09",
+    "week_end": "2026-12-15",
+    "new_listings": [
+      {
+        "listing_id": "pg-22075459",
+        "property_name": "Kovan Grandeur",
+        "address": "118 Tampines Road, Hougang / Punggol / Sengkang",
+        "price": 1288000
+      },
+      {
+        "listing_id": "pg-500348247",
+        "property_name": "Bliss Loft",
+        "address": "25 Kim Keat Close, Balestier / Toa Payoh",
+        "price": 1200000
+      },
+      {
+        "listing_id": "pg-500348245",
+        "property_name": "Bliss Loft",
+        "address": "25 Kim Keat Close, Balestier / Toa Payoh",
+        "price": 1200000
+      },
+      {
+        "listing_id": "pg-500348493",
+        "property_name": "Bliss Loft",
+        "address": "25 Kim Keat Close, Balestier / Toa Payoh",
+        "price": 1200000
+      },
+      {
+        "listing_id": "pg-500348334",
+        "property_name": "Bliss Loft",
+        "address": "25 Kim Keat Close, Balestier / Toa Payoh",
+        "price": 1200000
+      },
+      {
+        "listing_id": "pg-500348241",
+        "property_name": "Bliss Loft",
+        "address": "25 Kim Keat Close, Balestier / Toa Payoh",
+        "price": 1200000
+      },
+      {
+        "listing_id": "pg-500348195",
+        "property_name": "Bliss Loft",
+        "address": "25 Kim Keat Close, Balestier / Toa Payoh",
+        "price": 1200000
+      },
+      {
+        "listing_id": "pg-500345301",
+        "property_name": "3 @ Sandilands",
+        "address": "3 Sandilands Road, Hougang / Punggol / Sengkang",
+        "price": 1188888
+      }
+    ],
+    "went_inactive": [
+      {
+        "listing_id": "pg-500087971",
+        "property_name": "Riversails",
+        "address": "16 Upper Serangoon Crescent, Hougang / Punggol / Sengkang",
+        "last_price": 1280000
+      },
+      {
+        "listing_id": "pg-500063149",
+        "property_name": "Riviera 38",
+        "address": "38 Mar Thoma Road, Balestier / Toa Payoh",
+        "last_price": 1250000
+      },
+      {
+        "listing_id": "pg-500063001",
+        "property_name": "Riviera 38",
+        "address": "38 Mar Thoma Road, Balestier / Toa Payoh",
+        "last_price": 1250000
+      },
+      {
+        "listing_id": "pg-500120092",
+        "property_name": "Riviera 38",
+        "address": "38 Mar Thoma Road, Balestier / Toa Payoh",
+        "last_price": 1260000
+      },
+      {
+        "listing_id": "pg-500217816",
+        "property_name": "Loft @ Rangoon",
+        "address": "113 Rangoon Road, Farrer Park / Serangoon Rd",
+        "last_price": 1150000
+      },
+      {
+        "listing_id": "pg-60233729",
+        "property_name": "Riviera 38",
+        "address": "38 Mar Thoma Road, Balestier / Toa Payoh",
+        "last_price": 1239888
+      },
+      {
+        "listing_id": "pg-500308077",
+        "property_name": "Heron Bay",
+        "address": "Upper Serangoon View, Hougang / Punggol / Sengkang",
+        "last_price": 1288888
+      },
+      {
+        "listing_id": "pg-500323443",
+        "property_name": "Eastpoint Green",
+        "address": "5 Simei Street 3, Pasir Ris / Tampines",
+        "last_price": 1338000
+      },
+      {
+        "listing_id": "pg-25568886",
+        "property_name": "The Plaza",
+        "address": "7500A Beach Road, Beach Road / Bugis / Rochor",
+        "last_price": 1190000
+      }
+    ],
+    "price_changes": [
+      {
+        "listing_id": "pg-500219863",
+        "property_name": "Hillview Green",
+        "address": "",
+        "old_price": 1579000,
+        "new_price": 1539900,
+        "change_amount": -39100,
+        "change_percent": -2.5
+      }
+    ]
   }
 ]

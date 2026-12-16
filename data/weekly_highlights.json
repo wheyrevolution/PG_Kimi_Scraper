@@ -19887,5 +19887,50 @@
         "change_percent": -2.5
       }
     ]
+  },
+  {
+    "week_start": "2026-12-10",
+    "week_end": "2026-12-16",
+    "new_listings": [
+      {
+        "listing_id": "pg-500349179",
+        "property_name": "Leith Grove",
+        "address": "6 Leith Park, Hougang / Punggol / Sengkang",
+        "price": 1180000
+      }
+    ],
+    "went_inactive": [
+      {
+        "listing_id": "pg-20093925",
+        "property_name": "Carlyx Residence",
+        "address": "39 Carlisle Road, Farrer Park / Serangoon Rd",
+        "last_price": 1250000
+      },
+      {
+        "listing_id": "pg-500199486",
+        "property_name": "RiverBay",
+        "address": "23 Mar Thoma Road, Balestier / Toa Payoh",
+        "last_price": 1249000
+      },
+      {
+        "listing_id": "pg-500267012",
+        "property_name": "Ascent @ 456",
+        "address": "456 Balestier Road, Balestier / Toa Payoh",
+        "last_price": 1248000
+      },
+      {
+        "listing_id": "pg-500188699",
+        "property_name": "The Criterion",
+        "address": "5 Yishun Street 51, Sembawang / Yishun",
+        "last_price": 1290000
+      },
+      {
+        "listing_id": "pg-25541823",
+        "property_name": "Palm Isles",
+        "address": "34 Flora Drive, Changi Airport / Changi Village",
+        "last_price": 1280000
+      }
+    ],
+    "price_changes": []
   }
 ]

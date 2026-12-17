@@ -19932,5 +19932,54 @@
       }
     ],
     "price_changes": []
+  },
+  {
+    "week_start": "2026-12-11",
+    "week_end": "2026-12-17",
+    "new_listings": [
+      {
+        "listing_id": "pg-500152048",
+        "property_name": "The Ranz",
+        "address": "109 Rangoon Road, Farrer Park / Serangoon Rd",
+        "price": 1565000
+      }
+    ],
+    "went_inactive": [
+      {
+        "listing_id": "pg-500289670",
+        "property_name": "Alexis",
+        "address": "356 Alexandra Road, Alexandra / Commonwealth",
+        "last_price": 1190000
+      },
+      {
+        "listing_id": "pg-500323271",
+        "property_name": "Kingsford Waterbay",
+        "address": "84 Upper Serangoon View, Hougang / Punggol / Sengkang",
+        "last_price": 1280000
+      },
+      {
+        "listing_id": "pg-500323443",
+        "property_name": "Eastpoint Green",
+        "address": "5 Simei Street 3, Pasir Ris / Tampines",
+        "last_price": 1338000
+      },
+      {
+        "listing_id": "pg-24446787",
+        "property_name": "Normanton Park",
+        "address": "45 Normanton Park, Buona Vista / West Coast / Clementi New Town",
+        "last_price": 1448000
+      }
+    ],
+    "price_changes": [
+      {
+        "listing_id": "pg-500135318",
+        "property_name": "Presto @ Upper Serangoon",
+        "address": "",
+        "old_price": 1288000,
+        "new_price": 1260000,
+        "change_amount": -28000,
+        "change_percent": -2.2
+      }
+    ]
   }
 ]

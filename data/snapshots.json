@@ -2742,5 +2742,19 @@
     "avg_price": 1243338,
     "avg_psf": 1462.65,
     "created_at": "2026-12-16T13:25:10.756627"
+  },
+  {
+    "id": "snap-c33761ba",
+    "week_start": "2026-12-11",
+    "week_end": "2026-12-17",
+    "total_listings": 572,
+    "active_listings": 100,
+    "inactive_listings": 472,
+    "new_listings": 1,
+    "went_inactive": 4,
+    "price_changes": 1,
+    "avg_price": 1244008,
+    "avg_psf": 1470.9,
+    "created_at": "2026-12-17T08:20:44.093429"
   }
 ]

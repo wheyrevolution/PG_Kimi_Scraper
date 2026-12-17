@@ -3538,5 +3538,17 @@
     "change_percent": -2.5,
     "recorded_at": "2026-12-15",
     "notes": "Price changed from S$1,579,000"
+  },
+  {
+    "id": "ph-72eb0090",
+    "listing_id": "pg-500135318",
+    "property_id": "prop-1bb48073",
+    "property_name": "Presto @ Upper Serangoon",
+    "price": 1260000,
+    "psf": 1540.34,
+    "change_amount": -28000,
+    "change_percent": -2.2,
+    "recorded_at": "2026-12-17",
+    "notes": "Price changed from S$1,288,000"
   }
 ]

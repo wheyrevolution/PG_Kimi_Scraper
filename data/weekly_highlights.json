@@ -19981,5 +19981,50 @@
         "change_percent": -2.2
       }
     ]
+  },
+  {
+    "week_start": "2026-12-12",
+    "week_end": "2026-12-18",
+    "new_listings": [
+      {
+        "listing_id": "pg-500346164",
+        "property_name": "Twin Waterfalls",
+        "address": "112 Punggol Walk, Hougang / Punggol / Sengkang",
+        "price": 1550000
+      },
+      {
+        "listing_id": "pg-500351069",
+        "property_name": "Riversails",
+        "address": "16 Upper Serangoon Crescent, Hougang / Punggol / Sengkang",
+        "price": 1299000
+      },
+      {
+        "listing_id": "pg-500350799",
+        "property_name": "Treasure Mansions",
+        "address": "15 Rosyth Avenue, Hougang / Punggol / Sengkang",
+        "price": 1188888
+      }
+    ],
+    "went_inactive": [
+      {
+        "listing_id": "pg-500267012",
+        "property_name": "Ascent @ 456",
+        "address": "456 Balestier Road, Balestier / Toa Payoh",
+        "last_price": 1248000
+      },
+      {
+        "listing_id": "pg-500327494",
+        "property_name": "Treasure Mansions",
+        "address": "15 Rosyth Avenue, Hougang / Punggol / Sengkang",
+        "last_price": 1188888
+      },
+      {
+        "listing_id": "pg-500152048",
+        "property_name": "The Ranz",
+        "address": "109 Rangoon Road, Farrer Park / Serangoon Rd",
+        "last_price": 1565000
+      }
+    ],
+    "price_changes": []
   }
 ]

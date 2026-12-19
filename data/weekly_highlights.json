@@ -20026,5 +20026,90 @@
       }
     ],
     "price_changes": []
+  },
+  {
+    "week_start": "2026-12-13",
+    "week_end": "2026-12-19",
+    "new_listings": [
+      {
+        "listing_id": "pg-500323610",
+        "property_name": "Maysprings",
+        "address": "6 Petir Road, Dairy Farm / Bukit Panjang / Choa Chu Kang",
+        "price": 1050000
+      },
+      {
+        "listing_id": "pg-500351201",
+        "property_name": "Normanton Park",
+        "address": "51 Normanton Park, Buona Vista / West Coast / Clementi New Town",
+        "price": 1399888
+      },
+      {
+        "listing_id": "pg-500350375",
+        "property_name": "Wynwood Grand",
+        "address": "21 Woodlands Drive 17, Admiralty / Woodlands",
+        "price": 1478000
+      },
+      {
+        "listing_id": "pg-500351441",
+        "property_name": "Kingsford Waterbay",
+        "address": "64 Upper Serangoon View, Hougang / Punggol / Sengkang",
+        "price": 1238888
+      }
+    ],
+    "went_inactive": [
+      {
+        "listing_id": "pg-60071647",
+        "property_name": "Bliss Loft",
+        "address": "25 Kim Keat Close, Balestier / Toa Payoh",
+        "last_price": 1180000
+      },
+      {
+        "listing_id": "pg-500116449",
+        "property_name": "Kingsford Waterbay",
+        "address": "Upper Serangoon View, Hougang / Punggol / Sengkang",
+        "last_price": 1250000
+      },
+      {
+        "listing_id": "pg-500219863",
+        "property_name": "Hillview Green",
+        "address": "61 Hume Avenue, Clementi Park / Upper Bukit Timah",
+        "last_price": 1539900
+      },
+      {
+        "listing_id": "pg-25483987",
+        "property_name": "Kingsford Waterbay",
+        "address": "72 Upper Serangoon View, Hougang / Punggol / Sengkang",
+        "last_price": 1300000
+      },
+      {
+        "listing_id": "pg-500109546",
+        "property_name": "Lilydale",
+        "address": "552 Yishun Ave 6, Sembawang / Yishun",
+        "last_price": 1099000
+      },
+      {
+        "listing_id": "pg-500316129",
+        "property_name": "Palm Gardens",
+        "address": "2D Hong San Walk, Dairy Farm / Bukit Panjang / Choa Chu Kang",
+        "last_price": 1088000
+      },
+      {
+        "listing_id": "pg-500346221",
+        "property_name": "Signature At Yishun",
+        "address": "37 Yishun Street 51, Sembawang / Yishun",
+        "last_price": 1400000
+      }
+    ],
+    "price_changes": [
+      {
+        "listing_id": "pg-25430133",
+        "property_name": "Kingsford Waterbay",
+        "address": "",
+        "old_price": 1250000,
+        "new_price": 1230000,
+        "change_amount": -20000,
+        "change_percent": -1.6
+      }
+    ]
   }
 ]

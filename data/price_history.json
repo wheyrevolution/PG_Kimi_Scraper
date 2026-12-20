@@ -3562,5 +3562,17 @@
     "change_percent": -1.6,
     "recorded_at": "2026-12-19",
     "notes": "Price changed from S$1,250,000"
+  },
+  {
+    "id": "ph-3bbdf688",
+    "listing_id": "pg-18419796",
+    "property_id": "prop-0686290b",
+    "property_name": "Viva Vista",
+    "price": 1249999,
+    "psf": 1197.32,
+    "change_amount": -50000,
+    "change_percent": -3.8,
+    "recorded_at": "2026-12-20",
+    "notes": "Price changed from S$1,299,999"
   }
 ]

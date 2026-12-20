@@ -20111,5 +20111,66 @@
         "change_percent": -1.6
       }
     ]
+  },
+  {
+    "week_start": "2026-12-14",
+    "week_end": "2026-12-20",
+    "new_listings": [
+      {
+        "listing_id": "pg-500350619",
+        "property_name": "Sea Esta",
+        "address": "20 Pasir Ris Link, Pasir Ris / Tampines",
+        "price": 1400000
+      },
+      {
+        "listing_id": "pg-500165295",
+        "property_name": "Eastpoint Green",
+        "address": "1 Simei Street 3, Pasir Ris / Tampines",
+        "price": 1390000
+      }
+    ],
+    "went_inactive": [
+      {
+        "listing_id": "pg-60167508",
+        "property_name": "Ascent @ 456",
+        "address": "456 Balestier Road, Balestier / Toa Payoh",
+        "last_price": 1248000
+      },
+      {
+        "listing_id": "pg-21050612",
+        "property_name": "Alexis",
+        "address": "356 Alexandra Road, Alexandra / Commonwealth",
+        "last_price": 1300000
+      },
+      {
+        "listing_id": "pg-500300204",
+        "property_name": "RiverBay",
+        "address": "23 Mar Thoma Road, Balestier / Toa Payoh",
+        "last_price": 1248000
+      },
+      {
+        "listing_id": "pg-500346164",
+        "property_name": "Twin Waterfalls",
+        "address": "112 Punggol Walk, Hougang / Punggol / Sengkang",
+        "last_price": 1550000
+      },
+      {
+        "listing_id": "pg-500350375",
+        "property_name": "Wynwood Grand",
+        "address": "21 Woodlands Drive 17, Admiralty / Woodlands",
+        "last_price": 1478000
+      }
+    ],
+    "price_changes": [
+      {
+        "listing_id": "pg-18419796",
+        "property_name": "Viva Vista",
+        "address": "",
+        "old_price": 1299999,
+        "new_price": 1249999,
+        "change_amount": -50000,
+        "change_percent": -3.8
+      }
+    ]
   }
 ]

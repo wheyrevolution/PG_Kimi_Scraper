@@ -20172,5 +20172,60 @@
         "change_percent": -3.8
       }
     ]
+  },
+  {
+    "week_start": "2026-12-15",
+    "week_end": "2026-12-21",
+    "new_listings": [
+      {
+        "listing_id": "pg-500352901",
+        "property_name": "Viva Vista",
+        "address": "3 South Buona Vista Road, Buona Vista / West Coast / Clementi New Town",
+        "price": 1249999
+      },
+      {
+        "listing_id": "pg-500316815",
+        "property_name": "Coastal Breeze Residences",
+        "address": "10 Loyang Besar Close, Changi Airport / Changi Village",
+        "price": 1550000
+      }
+    ],
+    "went_inactive": [
+      {
+        "listing_id": "pg-500249723",
+        "property_name": "Vibes @ Upper Serangoon",
+        "address": "488 Upper Serangoon Road, Hougang / Punggol / Sengkang",
+        "last_price": 1040000
+      },
+      {
+        "listing_id": "pg-500309993",
+        "property_name": "The Luxurie",
+        "address": "11 Compassvale Road, Hougang / Punggol / Sengkang",
+        "last_price": 1569890
+      },
+      {
+        "listing_id": "pg-500323443",
+        "property_name": "Eastpoint Green",
+        "address": "5 Simei Street 3, Pasir Ris / Tampines",
+        "last_price": 1338000
+      },
+      {
+        "listing_id": "pg-500165295",
+        "property_name": "Eastpoint Green",
+        "address": "1 Simei Street 3, Pasir Ris / Tampines",
+        "last_price": 1390000
+      }
+    ],
+    "price_changes": [
+      {
+        "listing_id": "pg-500010094",
+        "property_name": "Viva Vista",
+        "address": "",
+        "old_price": 1249999,
+        "new_price": 1239999,
+        "change_amount": -10000,
+        "change_percent": -0.8
+      }
+    ]
   }
 ]

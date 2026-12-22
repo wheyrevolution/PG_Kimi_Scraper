@@ -20227,5 +20227,78 @@
         "change_percent": -0.8
       }
     ]
+  },
+  {
+    "week_start": "2026-12-16",
+    "week_end": "2026-12-22",
+    "new_listings": [
+      {
+        "listing_id": "pg-500347868",
+        "property_name": "Mandarin Gardens",
+        "address": "5 Siglap Road, East Coast / Marine Parade",
+        "price": 1190000
+      },
+      {
+        "listing_id": "pg-500295598",
+        "property_name": "Riversails",
+        "address": "4 Upper Serangoon Crescent, Hougang / Punggol / Sengkang",
+        "price": 1300000
+      }
+    ],
+    "went_inactive": [
+      {
+        "listing_id": "pg-500302922",
+        "property_name": "Kingsford Waterbay",
+        "address": "84 Upper Serangoon View, Hougang / Punggol / Sengkang",
+        "last_price": 1300000
+      },
+      {
+        "listing_id": "pg-500297682",
+        "property_name": "Parc Sophia",
+        "address": "8 Adis Road, Orchard / River Valley",
+        "last_price": 1250000
+      },
+      {
+        "listing_id": "pg-500245596",
+        "property_name": "Coastal Breeze Residences",
+        "address": "10 Loyang Besar Close, Changi Airport / Changi Village",
+        "last_price": 1550000
+      },
+      {
+        "listing_id": "pg-500323610",
+        "property_name": "Maysprings",
+        "address": "6 Petir Road, Dairy Farm / Bukit Panjang / Choa Chu Kang",
+        "last_price": 1050000
+      },
+      {
+        "listing_id": "pg-500351201",
+        "property_name": "Normanton Park",
+        "address": "51 Normanton Park, Buona Vista / West Coast / Clementi New Town",
+        "last_price": 1399888
+      },
+      {
+        "listing_id": "pg-500350375",
+        "property_name": "Wynwood Grand",
+        "address": "21 Woodlands Drive 17, Admiralty / Woodlands",
+        "last_price": 1478000
+      },
+      {
+        "listing_id": "pg-500316815",
+        "property_name": "Coastal Breeze Residences",
+        "address": "10 Loyang Besar Close, Changi Airport / Changi Village",
+        "last_price": 1550000
+      }
+    ],
+    "price_changes": [
+      {
+        "listing_id": "pg-500352901",
+        "property_name": "Viva Vista",
+        "address": "",
+        "old_price": 1249999,
+        "new_price": 1239999,
+        "change_amount": -10000,
+        "change_percent": -0.8
+      }
+    ]
   }
 ]

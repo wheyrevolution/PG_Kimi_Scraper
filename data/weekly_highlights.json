@@ -20300,5 +20300,84 @@
         "change_percent": -0.8
       }
     ]
+  },
+  {
+    "week_start": "2026-12-18",
+    "week_end": "2026-12-24",
+    "new_listings": [
+      {
+        "listing_id": "pg-500030972",
+        "property_name": "Eight Courtyards",
+        "address": "12 Canberra Drive, Sembawang / Yishun",
+        "price": 1440000
+      },
+      {
+        "listing_id": "pg-500351509",
+        "property_name": "Stadia",
+        "address": "27 Yio Chu Kang Road, Hougang / Punggol / Sengkang",
+        "price": 1500000
+      },
+      {
+        "listing_id": "pg-500317745",
+        "property_name": "The Esparis",
+        "address": "7 Pasir Ris Drive 4, Pasir Ris / Tampines",
+        "price": 1578000
+      }
+    ],
+    "went_inactive": [
+      {
+        "listing_id": "pg-500293991",
+        "property_name": "Kingsford Waterbay",
+        "address": "68 Upper Serangoon View, Hougang / Punggol / Sengkang",
+        "last_price": 1318000
+      },
+      {
+        "listing_id": "pg-500109546",
+        "property_name": "Lilydale",
+        "address": "552 Yishun Ave 6, Sembawang / Yishun",
+        "last_price": 1099000
+      },
+      {
+        "listing_id": "pg-500276040",
+        "property_name": "Alexis",
+        "address": "356 Alexandra Road, Alexandra / Commonwealth",
+        "last_price": 1190000
+      },
+      {
+        "listing_id": "pg-500329721",
+        "property_name": "The Promenade @ Pelikat",
+        "address": "183 Jalan Pelikat, Hougang / Punggol / Sengkang",
+        "last_price": 1320000
+      },
+      {
+        "listing_id": "pg-25514876",
+        "property_name": "Phoenix Residences",
+        "address": "81 Phoenix Avenue, Dairy Farm / Bukit Panjang / Choa Chu Kang",
+        "last_price": 1200000
+      },
+      {
+        "listing_id": "pg-500350619",
+        "property_name": "Sea Esta",
+        "address": "20 Pasir Ris Link, Pasir Ris / Tampines",
+        "last_price": 1400000
+      },
+      {
+        "listing_id": "pg-500347868",
+        "property_name": "Mandarin Gardens",
+        "address": "5 Siglap Road, East Coast / Marine Parade",
+        "last_price": 1190000
+      }
+    ],
+    "price_changes": [
+      {
+        "listing_id": "pg-18419796",
+        "property_name": "Viva Vista",
+        "address": "",
+        "old_price": 1249999,
+        "new_price": 1239999,
+        "change_amount": -10000,
+        "change_percent": -0.8
+      }
+    ]
   }
 ]

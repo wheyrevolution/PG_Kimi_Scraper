@@ -20379,5 +20379,60 @@
         "change_percent": -0.8
       }
     ]
+  },
+  {
+    "week_start": "2026-12-19",
+    "week_end": "2026-12-25",
+    "new_listings": [
+      {
+        "listing_id": "pg-500355296",
+        "property_name": "Sol Acres",
+        "address": "8 Choa Chu Kang Grove, Dairy Farm / Bukit Panjang / Choa Chu Kang",
+        "price": 1499999
+      }
+    ],
+    "went_inactive": [
+      {
+        "listing_id": "pg-23947178",
+        "property_name": "Bliss Loft",
+        "address": "25 Kim Keat Close, Balestier / Toa Payoh",
+        "last_price": 1200000
+      },
+      {
+        "listing_id": "pg-500272444",
+        "property_name": "3 @ Phillips",
+        "address": "3 Phillips Avenue, Hougang / Punggol / Sengkang",
+        "last_price": 1300000
+      },
+      {
+        "listing_id": "pg-500284605",
+        "property_name": "The Terrace",
+        "address": "100 Edgedale Plains, Hougang / Punggol / Sengkang",
+        "last_price": 1530000
+      },
+      {
+        "listing_id": "pg-500290022",
+        "property_name": "Palm Isles",
+        "address": "34 Flora Drive, Changi Airport / Changi Village",
+        "last_price": 1280000
+      },
+      {
+        "listing_id": "pg-500309993",
+        "property_name": "The Luxurie",
+        "address": "11 Compassvale Road, Hougang / Punggol / Sengkang",
+        "last_price": 1569890
+      }
+    ],
+    "price_changes": [
+      {
+        "listing_id": "pg-500188699",
+        "property_name": "The Criterion",
+        "address": "",
+        "old_price": 1290000,
+        "new_price": 1268000,
+        "change_amount": -22000,
+        "change_percent": -1.7
+      }
+    ]
   }
 ]

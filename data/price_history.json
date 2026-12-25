@@ -3610,5 +3610,17 @@
     "change_percent": -0.8,
     "recorded_at": "2026-12-24",
     "notes": "Price changed from S$1,249,999"
+  },
+  {
+    "id": "ph-f0dc144b",
+    "listing_id": "pg-500188699",
+    "property_id": "prop-e9b148a8",
+    "property_name": "The Criterion",
+    "price": 1268000,
+    "psf": 1385.79,
+    "change_amount": -22000,
+    "change_percent": -1.7,
+    "recorded_at": "2026-12-25",
+    "notes": "Price changed from S$1,290,000"
   }
 ]
